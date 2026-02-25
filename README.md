@@ -1,8 +1,8 @@
-# Task Management REST API 🚀
+# Task Management REST API
 
 A secure backend REST API built using Node.js, Express, and MongoDB Atlas.
 
-## 🔥 Features
+## Features
 
 - User Registration & Login
 - JWT Authentication
@@ -14,7 +14,7 @@ A secure backend REST API built using Node.js, Express, and MongoDB Atlas.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Node.js
 - Express.js
@@ -26,7 +26,7 @@ A secure backend REST API built using Node.js, Express, and MongoDB Atlas.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 src/
@@ -84,7 +84,7 @@ http://localhost:5000
 
 ---
 
-## 🔐 Authentication Endpoints
+## Authentication Endpoints
 
 ### Register
 POST `/api/auth/register`
@@ -104,7 +104,7 @@ Returns JWT token.
 
 ---
 
-## 📌 Task Endpoints (Protected)
+## Task Endpoints (Protected)
 
 ### Create Task
 POST `/api/tasks`
@@ -138,13 +138,7 @@ DELETE `/api/tasks/:id`
 
 ---
 
-## 📸 Screenshots
-
-(Add screenshots here)
-
----
-
-## 📈 Future Improvements
+## Future Improvements
 
 - Role-based access (Admin)
 - Input validation (Joi/Zod)
@@ -153,6 +147,6 @@ DELETE `/api/tasks/:id`
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 Isha Jain
